@@ -25,9 +25,9 @@ University of Science and Technology.
 
 | Repository | Domain | Stack | Summary & Design Docs |
 |---|---|---|---|
-| [AT-CMD-Interface](https://github.com/ASRock0805/AT-CMD-Interface) | Test automation | Python, Tkinter, pyserial | UART AT command console with GUI/transport decoupling. [Design](https://github.com/ASRock0805/AT-CMD-Interface/blob/main/docs/DESIGN.md) · [Case study](https://asrock0805.github.io/projects/at-cmd-interface/) |
+| [AT-CMD-Interface](https://github.com/ASRock0805/AT-CMD-Interface) | Test automation | Python, Tkinter, pyserial | UART AT command console with GUI/transport decoupling. [Design](https://github.com/ASRock0805/AT-CMD-Interface/blob/main/docs/DESIGN.md) · [Case study](https://asrock0805.github.io/projects/at-cmd-interface/) · [Live Demo](https://asrock0805.github.io/AT-CMD-Interface/) |
 | [Water-Circulation-Control-System](https://github.com/ASRock0805/Water-Circulation-Control-System) | Embedded control | Arduino, I2C | Ten prototype repositories consolidated into a three-layer sensing/actuation/closed-loop archive of 13 sketches. [Design](https://github.com/ASRock0805/Water-Circulation-Control-System/blob/main/docs/DESIGN.md) · [Case study](https://asrock0805.github.io/projects/water-circulation/) |
-| [Test-Time-Calculator](https://github.com/ASRock0805/Test-Time-Calculator) | Laboratory tooling | Python | Test-log timestamp extraction, total/float time aggregation, CSV export. [Design](https://github.com/ASRock0805/Test-Time-Calculator/blob/main/docs/DESIGN.md) |
+| [Test-Time-Calculator](https://github.com/ASRock0805/Test-Time-Calculator) | Laboratory tooling | Python | Test-log timestamp extraction, total/float time aggregation, CSV export. [Design](https://github.com/ASRock0805/Test-Time-Calculator/blob/main/docs/DESIGN.md) · [Case study](https://asrock0805.github.io/projects/test-time-calculator/) · [Live Demo](https://asrock0805.github.io/Test-Time-Calculator/) |
 | [AD9833-Waveform-Generator](https://github.com/ASRock0805/AD9833-Waveform-Generator) | Embedded instrumentation | Arduino, SPI | AD9833 DDS waveform generation with documented register sequence. [Design](https://github.com/ASRock0805/AD9833-Waveform-Generator/blob/main/docs/DESIGN.md) |
 
 Complete case studies, including the independently deployed
