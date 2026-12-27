@@ -5,7 +5,7 @@ RF & OTA Hardware Validation Engineer · Test Automation · Embedded & Modern We
 [Website](https://asrock0805.github.io/) · CV (EN): [Web](https://asrock0805.github.io/resume/) / [PDF](https://asrock0805.github.io/cv/Yi-Xuan-Starke-Wang-CV-EN.pdf) · 履歷 (ZH): [Web](https://asrock0805.github.io/zh/resume/) / [PDF](https://asrock0805.github.io/cv/Yi-Xuan-Starke-Wang-CV-ZH.pdf) · [LinkedIn](https://www.linkedin.com/in/asrockwang0805/) · [Email](mailto:asrock129913961@gmail.com)
 
 Part-time M.S. candidate in Cloud Computing and IoT, National Chung
-Cheng University; B.S. in Information Management, National Yunlin
+Cheng University; Bachelor of Information Management (B.I.M.), National Yunlin
 University of Science and Technology.
 
 ## Technical Focus
