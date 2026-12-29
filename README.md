@@ -28,15 +28,13 @@ University of Science and Technology.
 
 | Repository | Stack | Summary |
 |---|---|---|
+| [invest-board](https://github.com/ASRock0805/invest-board) | Preact, TypeScript | Taiwan ETF and cross-market analytics dashboard (PWA). [Live](https://asrock0805.github.io/invest-board/) · [Case study](https://asrock0805.github.io/projects/invest-board/) |
 | [AT-CMD-Interface](https://github.com/ASRock0805/AT-CMD-Interface) | Python, TypeScript | UART AT-command validation with GUI and Web Serial terminal. [Design](https://github.com/ASRock0805/AT-CMD-Interface/blob/main/docs/DESIGN.md) · [Live](https://asrock0805.github.io/AT-CMD-Interface/) |
 | [Test-Time-Calculator](https://github.com/ASRock0805/Test-Time-Calculator) | Python, TypeScript | Measurement-log parsing and 24h shift timeline analysis. [Design](https://github.com/ASRock0805/Test-Time-Calculator/blob/main/docs/DESIGN.md) · [Live](https://asrock0805.github.io/Test-Time-Calculator/) |
 | [Water-Circulation-Control-System](https://github.com/ASRock0805/Water-Circulation-Control-System) | Arduino, I2C | Closed-loop sensing and actuation archive consolidated from ten prototypes. [Design](https://github.com/ASRock0805/Water-Circulation-Control-System/blob/main/docs/DESIGN.md) |
 | [AD9833-Waveform-Generator](https://github.com/ASRock0805/AD9833-Waveform-Generator) | Arduino, SPI | DDS waveform generation with documented register sequence. [Design](https://github.com/ASRock0805/AD9833-Waveform-Generator/blob/main/docs/DESIGN.md) |
 
-Complete case studies, including the independently deployed
-[Invest Board](https://asrock0805.github.io/invest-board/)
-([case study](https://asrock0805.github.io/projects/invest-board/)),
-and technical notes are published at
+Complete case studies and technical notes are published at
 [asrock0805.github.io](https://asrock0805.github.io/).
 
 Earlier Arduino hardware modules and historical prototypes are
