@@ -1,8 +1,9 @@
 # Yi-Xuan (Starke) Wang · 王宜璿
 
+![RF/OTA Validation](https://img.shields.io/badge/RF%2FOTA-Validation-0F4C81?style=flat-square&labelColor=24292F) ![TypeScript Strict](https://img.shields.io/badge/TypeScript-Strict-0F4C81?style=flat-square&labelColor=24292F) ![Python Automation](https://img.shields.io/badge/Python-Automation-0F766E?style=flat-square&labelColor=24292F) ![Astro Static Sites](https://img.shields.io/badge/Astro-Static%20Sites-0F766E?style=flat-square&labelColor=24292F)
+
 RF & OTA Hardware Validation Engineer · Test Automation · Embedded & Modern Web Systems · Taoyuan, Taiwan
 
-![RF OTA](https://img.shields.io/badge/RF%2FOTA-Validation-9A5B13?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square) ![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square) ![Astro](https://img.shields.io/badge/Astro-Static%20Sites-BC52EE?style=flat-square)
 
 [Website](https://asrock0805.github.io/) · CV (EN): [Web](https://asrock0805.github.io/resume/) / [PDF](https://asrock0805.github.io/cv/Yi-Xuan-Starke-Wang-CV-EN.pdf) · 履歷 (ZH): [Web](https://asrock0805.github.io/zh/resume/) / [PDF](https://asrock0805.github.io/cv/Yi-Xuan-Starke-Wang-CV-ZH.pdf) · [LinkedIn](https://www.linkedin.com/in/asrockwang0805/) · [Email](mailto:asrock129913961@gmail.com)
 
